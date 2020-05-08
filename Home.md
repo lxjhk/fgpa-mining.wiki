@@ -1,6 +1,6 @@
-输入：`headerinfo', 76 Bytes
+Input：`headerinfo', 76 Bytes
 
-输出：`sha256(sha256(headerinfo + Nonce))` 
+Ouput：`sha256(sha256(headerinfo + Nonce))` 
 
 `Nonce` is incremented from `0x00000000` to `0xFFFFFFFF`
 
